@@ -1,6 +1,6 @@
 # Grammar Check API
 
-Grammar Check is a grammar checker and spell check API that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
+Grammar Check is a grammar checker and spell check API for English text that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/grammarcheck.svg)](https://www.npmjs.com/package/@apiverve/grammarcheck)
 
