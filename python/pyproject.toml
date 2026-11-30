@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-grammarcheck"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Grammar Check is a grammar checker and spell check API that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake."
+description = "Grammar Check is a grammar checker and spell check API for English text that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake."
 keywords = ["grammar check api", "grammar checker api", "spell check api", "spell check", "check spelling and grammar"]
 readme = "README.md"
 requires-python = ">=3.9"
