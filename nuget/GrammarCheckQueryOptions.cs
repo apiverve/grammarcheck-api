@@ -11,7 +11,7 @@ namespace APIVerve.API.GrammarCheck
     public class GrammarCheckQueryOptions
     {
         /// <summary>
-        /// The text you want to check for grammatical and spelling errors
+        /// The English text you want to check for grammatical and spelling errors
         /// </summary>
         [JsonProperty("text")]
         public string Text { get; set; }

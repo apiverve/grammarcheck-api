@@ -1,7 +1,7 @@
 Grammar Check API
 ============
 
-Grammar Check is a grammar checker and spell check API that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
+Grammar Check is a grammar checker and spell check API for English text that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.GrammarCheck.svg)](https://www.nuget.org/packages/APIVerve.API.GrammarCheck)
