@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/grammarcheck?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [text] (required) - The text you want to check for grammatical and spelling errors [maxLength: 50000]
+/// * [text] (required) - The English text you want to check for grammatical and spelling errors [maxLength: 50000]
 class GrammarcheckClient {
   final String apiKey;
   final String baseUrl;

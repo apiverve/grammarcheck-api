@@ -1,6 +1,6 @@
 # Grammar Check API - Dart/Flutter Client
 
-Grammar Check is a grammar checker and spell check API that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
+Grammar Check is a grammar checker and spell check API for English text that inspects text for spelling and grammar errors, returning the corrected wording, error count, and a modified flag. Paid plans add detailed rule descriptions, character offsets, and suggestions for every detected mistake.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_grammarcheck.svg)](https://pub.dev/packages/apiverve_grammarcheck)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_grammarcheck: ^1.2.6
+  apiverve_grammarcheck: ^1.2.7
 ```
 
 Then run:
